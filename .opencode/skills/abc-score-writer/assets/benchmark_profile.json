@@ -1,0 +1,12 @@
+{
+  "schema": "benchmark_profile/1",
+  "source": "reference kurd_982e3dca.abc and the v0.3.12 arrangement study",
+  "hard": {
+    "duration_margin": 1.0,
+    "maqam_min_pct": 98.0,
+    "flat2_min_pct": 4.0,
+    "natural2_max_pct": 2.0
+  },
+  "notes": "Reference observations only, not targets, gates or a quality verdict. Bands are provisional; a tender ballad may fail several rows on purpose.",
+  "legacy_note": "The former FEEL bands came from kurd_982e3dca.abc and the v0.3.12 study, not from the desired Ajam reference; they are removed and are not a verdict or a target."
+}

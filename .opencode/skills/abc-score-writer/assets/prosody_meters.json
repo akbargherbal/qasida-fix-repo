@@ -1,0 +1,203 @@
+{
+  "schema": "prosody_meters/1",
+  "note": "A small matching table, not an arud treatise. H is a heavy syllable, L is a light syllable. Boundaries are 1-based syllable ends. zihaf lists documented foot licences; final_cuts applies only to the last foot. Everything here is a report for the writer, never a gate.",
+  "meters": {
+    "al-Kāmil": {
+      "id": "al-Kamil",
+      "aliases": ["kamil", "al-kamil"],
+      "arabic": "الكامل",
+      "source": "Classical Arabic arud: mutafa'ilun x3 (al-Khalil); idmar and final qat' are standard licences.",
+      "definition": "Three mutafa'ilun feet: LLHLH LLHLH LLHLH; idmar may close the first sabab to HHLH; the final foot may be cut.",
+      "feet": ["LLHLH", "LLHLH", "LLHLH"],
+      "foot_names": ["mutafa'ilun", "mutafa'ilun", "mutafa'ilun"],
+      "boundaries": [5, 10, 15],
+      "foot_boundaries": [[1, 5], [6, 10], [11, 15]],
+      "zihaf": {
+        "LLHLH": [
+          {"name": "idmar", "pattern": "HHLH", "isolated": false}
+        ]
+      },
+      "final_cuts": {
+        "LLHLH": [
+          {"name": "qat'", "pattern": "LLHH"},
+          {"name": "qat'+idmar", "pattern": "HHH"},
+          {"name": "hadhadh", "pattern": "LLH"}
+        ]
+      }
+    },
+    "al-Wāfir": {
+      "id": "al-Wafir",
+      "aliases": ["wafir", "al-wafir"],
+      "arabic": "الوافر",
+      "source": "Classical Arabic arud: mufa'alatun mufa'alatun fa'ulun; 'asb is the common first-foot licence.",
+      "definition": "Two mufa'alatun feet and a final fa'ulun: LHLLH LHLLH LHH; 'asb may make LHLLH into LHHH.",
+      "feet": ["LHLLH", "LHLLH", "LHH"],
+      "foot_names": ["mufa'alatun", "mufa'alatun", "fa'ulun"],
+      "boundaries": [5, 10, 13],
+      "foot_boundaries": [[1, 5], [6, 10], [11, 13]],
+      "zihaf": {
+        "LHLLH": [
+          {"name": "'asb", "pattern": "LHHH", "isolated": false}
+        ],
+        "LHH": [
+          {"name": "qabd", "pattern": "LHL", "isolated": true}
+        ]
+      },
+      "final_cuts": {
+        "LHH": [
+          {"name": "qataf", "pattern": "LH"}
+        ]
+      }
+    },
+    "al-Ṭawīl": {
+      "id": "al-Tawil",
+      "aliases": ["tawil", "al-tawil"],
+      "arabic": "الطويل",
+      "source": "Classical Arabic arud: fa'ulun mafa'ilun fa'ulun mafa'ilun; qabd and hadhf are standard.",
+      "definition": "Four feet: LHH LHHH LHH LHHH; qabd gives LHL or LHLH, and the last foot may be shortened.",
+      "feet": ["LHH", "LHHH", "LHH", "LHHH"],
+      "foot_names": ["fa'ulun", "mafa'ilun", "fa'ulun", "mafa'ilun"],
+      "boundaries": [3, 7, 10, 14],
+      "foot_boundaries": [[1, 3], [4, 7], [8, 10], [11, 14]],
+      "zihaf": {
+        "LHH": [
+          {"name": "qabd", "pattern": "LHL", "isolated": false}
+        ],
+        "LHHH": [
+          {"name": "qabd", "pattern": "LHLH", "isolated": false}
+        ]
+      },
+      "final_cuts": {
+        "LHH": [
+          {"name": "hadhf", "pattern": "LH"}
+        ],
+        "LHHH": [
+          {"name": "hadhf", "pattern": "LHH"},
+          {"name": "qasr", "pattern": "LHHH"}
+        ]
+      }
+    },
+    "al-Basīṭ": {
+      "id": "al-Basit",
+      "aliases": ["basit", "al-basit"],
+      "arabic": "البسيط",
+      "source": "Classical Arabic arud: mustaf'ilun fa'ilun mustaf'ilun fa'ilun; khabn, tayy and final qat' are standard.",
+      "definition": "Four feet: HHLH HLH HHLH HLH; khabn gives LHLH or LLH, tayy gives HLLH, and the final foot may be cut.",
+      "feet": ["HHLH", "HLH", "HHLH", "HLH"],
+      "foot_names": ["mustaf'ilun", "fa'ilun", "mustaf'ilun", "fa'ilun"],
+      "boundaries": [4, 7, 11, 14],
+      "foot_boundaries": [[1, 4], [5, 7], [8, 11], [12, 14]],
+      "zihaf": {
+        "HHLH": [
+          {"name": "khabn", "pattern": "LHLH", "isolated": false},
+          {"name": "tayy", "pattern": "HLLH", "isolated": true}
+        ],
+        "HLH": [
+          {"name": "khabn", "pattern": "LLH", "isolated": false}
+        ]
+      },
+      "final_cuts": {
+        "HLH": [
+          {"name": "qat'", "pattern": "HH"},
+          {"name": "hadhf", "pattern": "HL"}
+        ]
+      }
+    },
+    "al-Ramal": {
+      "id": "al-Ramal",
+      "aliases": ["ramal", "al-ramal"],
+      "arabic": "الرمل",
+      "source": "Classical Arabic arud: fa'ilatun x3; khabn and the shortened final foot are standard.",
+      "definition": "Three fa'ilatun feet: HLHH HLHH HLHH; khabn gives LLHH; the last foot may become HLH or LLH.",
+      "feet": ["HLHH", "HLHH", "HLHH"],
+      "foot_names": ["fa'ilatun", "fa'ilatun", "fa'ilatun"],
+      "boundaries": [4, 8, 12],
+      "foot_boundaries": [[1, 4], [5, 8], [9, 12]],
+      "zihaf": {
+        "HLHH": [
+          {"name": "khabn", "pattern": "LLHH", "isolated": false}
+        ]
+      },
+      "final_cuts": {
+        "HLHH": [
+          {"name": "hadhf", "pattern": "HLH"},
+          {"name": "khabn+hadhf", "pattern": "LLH"}
+        ]
+      }
+    },
+    "al-Khafīf": {
+      "id": "al-Khafif",
+      "aliases": ["khafif", "al-khafif"],
+      "arabic": "الخفيف",
+      "source": "Classical Arabic arud: fa'ilatun mustaf'ilun fa'ilatun; khabn and shortened final foot are standard.",
+      "definition": "Three feet: HLHH HHLH HLHH; khabn gives LLHH or LHLH; the last foot may become HLH or LLH.",
+      "feet": ["HLHH", "HHLH", "HLHH"],
+      "foot_names": ["fa'ilatun", "mustaf'ilun", "fa'ilatun"],
+      "boundaries": [4, 8, 12],
+      "foot_boundaries": [[1, 4], [5, 8], [9, 12]],
+      "zihaf": {
+        "HLHH": [
+          {"name": "khabn", "pattern": "LLHH", "isolated": false}
+        ],
+        "HHLH": [
+          {"name": "khabn", "pattern": "LHLH", "isolated": false}
+        ]
+      },
+      "final_cuts": {
+        "HLHH": [
+          {"name": "hadhf", "pattern": "HLH"},
+          {"name": "khabn+hadhf", "pattern": "LLH"}
+        ]
+      }
+    },
+    "al-Sarīʿ": {
+      "id": "al-Sari",
+      "aliases": ["sari", "sari'", "al-sari"],
+      "arabic": "السريع",
+      "source": "Classical Arabic arud: mustaf'ilun mustaf'ilun maf'ulatu; tayy, khabn and final kasf are standard.",
+      "definition": "Three feet: HHLH HHLH HHHL; khabn/tayy shorten either mustaf'ilun; the final maf'ulatu is often kasf to HHH.",
+      "feet": ["HHLH", "HHLH", "HHHL"],
+      "foot_names": ["mustaf'ilun", "mustaf'ilun", "maf'ulatu"],
+      "boundaries": [4, 8, 12],
+      "foot_boundaries": [[1, 4], [5, 8], [9, 12]],
+      "zihaf": {
+        "HHLH": [
+          {"name": "khabn", "pattern": "LHLH", "isolated": false},
+          {"name": "tayy", "pattern": "HLLH", "isolated": false}
+        ],
+        "HHHL": [
+          {"name": "khabn", "pattern": "LHHL", "isolated": true}
+        ]
+      },
+      "final_cuts": {
+        "HHHL": [
+          {"name": "kasf", "pattern": "HHH"},
+          {"name": "waqf", "pattern": "HHL"},
+          {"name": "tayy+kasf", "pattern": "HLH"}
+        ]
+      }
+    },
+    "al-Mutaqārib": {
+      "id": "al-Mutaqarib",
+      "aliases": ["mutaqarib", "al-mutaqarib"],
+      "arabic": "المتقارب",
+      "source": "Classical Arabic arud: fa'ulun x4 per hemistich; qabd and final hadhf are standard.",
+      "definition": "Four fa'ulun feet: LHH LHH LHH LHH; qabd gives LHL; the last foot may be cut to LH.",
+      "feet": ["LHH", "LHH", "LHH", "LHH"],
+      "foot_names": ["fa'ulun", "fa'ulun", "fa'ulun", "fa'ulun"],
+      "boundaries": [3, 6, 9, 12],
+      "foot_boundaries": [[1, 3], [4, 6], [7, 9], [10, 12]],
+      "zihaf": {
+        "LHH": [
+          {"name": "qabd", "pattern": "LHL", "isolated": false}
+        ]
+      },
+      "final_cuts": {
+        "LHH": [
+          {"name": "hadhf", "pattern": "LH"},
+          {"name": "qabd+hadhf", "pattern": "LL"}
+        ]
+      }
+    }
+  }
+}

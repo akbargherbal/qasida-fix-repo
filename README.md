@@ -18,7 +18,19 @@ tools/validate.sh      regenerate and validate everything
 reports/validation.txt saved validation output
 PLAN.md                the fix plan written before implementation
 PLAYBOOK.md            reusable plan for the next faulty score + new lyrics
+AGENTS.md              song-workspace instructions installed by abc-score-writer's install.sh
+opencode.json          sets `song` as the default OpenCode agent
+.opencode/skills/abc-score-writer/  installed abc-score-writer skill (v0.3.21)
+.opencode/agents/     song, interpreter, composer, judge agents
 ```
+
+## Installed composer skill
+
+This repo is also a song workspace created with `install.sh --project` from
+[`akbargherbal/abc_score_composer`](https://github.com/akbargherbal/abc_score_composer)
+(v0.3.21). The runtime skill and its four agents live under `.opencode/`.
+Songs written with it go under `songs/<run>/` and finish with
+`songs/<run>/out.zip`.
 
 ## What changed
 

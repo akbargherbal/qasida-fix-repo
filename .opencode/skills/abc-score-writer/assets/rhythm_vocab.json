@@ -1,0 +1,994 @@
+{
+  "schema": "rhythm_vocab/1",
+  "generated_from": {
+    "bank": "assets/phrase_bank.json",
+    "bank_schema": "phrase_bank/2",
+    "method": "cut each phrase at the meter's bar lines; drop the pitches; leave out a phrase whose note crosses a bar"
+  },
+  "counts": {
+    "phrases": 48,
+    "empty_meters": {},
+    "meters": {
+      "4/4": {
+        "phrases": 39,
+        "skipped": 9,
+        "sung_bars": 84,
+        "shapes": 62
+      },
+      "2/4": {
+        "phrases": 23,
+        "skipped": 25,
+        "sung_bars": 92,
+        "shapes": 35
+      }
+    }
+  },
+  "meters": {
+    "4/4": {
+      "meter": "4/4",
+      "bar_beats": 4.0,
+      "phrases": 39,
+      "skipped": 9,
+      "skipped_ids": [
+        "P006",
+        "P010",
+        "P012",
+        "P015",
+        "P021",
+        "P026",
+        "P032",
+        "P045",
+        "P046"
+      ],
+      "sung_bars": 84,
+      "shapes": [
+        {
+          "syllables": 1,
+          "beats": 4.0,
+          "count": 4,
+          "rhythm": "4",
+          "sources": [
+            "P001",
+            "P020",
+            "P025",
+            "P042"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "2 2",
+          "sources": [
+            "P048"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 3",
+          "sources": [
+            "P048"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 0.5 2 r:0.5",
+          "sources": [
+            "P005"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 7,
+          "rhythm": "1 1 1 1",
+          "sources": [
+            "P004",
+            "P007",
+            "P030",
+            "P034"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 2,
+          "rhythm": "0.75 0.75 1.5 1",
+          "sources": [
+            "P044"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 2 1",
+          "sources": [
+            "P030"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 1 1 0.5 r:0.5",
+          "sources": [
+            "P033"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 r:0.5 0.5 1 1",
+          "sources": [
+            "P020"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 r:0.5 1 1 0.5",
+          "sources": [
+            "P025"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "2 1 0.5 0.5",
+          "sources": [
+            "P005"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "r:0.5 0.5 1 1 1",
+          "sources": [
+            "P003"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 2,
+          "rhythm": "0.5 1 1 1 0.5",
+          "sources": [
+            "P029"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 2 r:0.25 0.5 0.5",
+          "sources": [
+            "P041"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 1 1 0.5 1",
+          "sources": [
+            "P019"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 1.5 r:0.25 0.25 1 0.5",
+          "sources": [
+            "P016"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.75 0.25 1 0.5 1 r:0.5",
+          "sources": [
+            "P014"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.75 0.75 1 0.5 1",
+          "sources": [
+            "P044"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.75 0.75 1.5 0.5 0.5",
+          "sources": [
+            "P044"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 0.5 0.5 1 1",
+          "sources": [
+            "P019"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 0.5 1 1 0.5",
+          "sources": [
+            "P009"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 0.5 r:0.5 0.75 0.75 0.5",
+          "sources": [
+            "P047"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 1 0.5 0.5 1",
+          "sources": [
+            "P030"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 1 1 0.5 0.5",
+          "sources": [
+            "P004"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 r:0.5 0.25 0.75 0.5 1",
+          "sources": [
+            "P013"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 r:0.5 0.5 0.5 1 0.5",
+          "sources": [
+            "P025"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1.5 1 0.25 0.25 0.5 r:0.5",
+          "sources": [
+            "P009"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 2,
+          "rhythm": "1 0.5 0.5 0.5 0.5 0.5 r:0.5",
+          "sources": [
+            "P039"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 2,
+          "rhythm": "1 0.5 1 0.5 0.5 0.5",
+          "sources": [
+            "P040"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 2,
+          "rhythm": "1.5 0.25 0.25 1 r:0.5 0.25 0.25",
+          "sources": [
+            "P011",
+            "P038"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.5 0.5 1 r:0.5",
+          "sources": [
+            "P035"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.5 1 1",
+          "sources": [
+            "P033"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 1.5 0.5 0.5",
+          "sources": [
+            "P043"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 r:0.5 0.5 0.5 0.5 r:0.5",
+          "sources": [
+            "P031"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 r:0.5 0.5 0.5 0.5 0.5 0.5",
+          "sources": [
+            "P036"
+          ]
+        },
+        {
+          "syllables": 6,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1.5 r:0.25 0.25 0.5 0.25 0.25 0.5 r:0.5",
+          "sources": [
+            "P013"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 3,
+          "rhythm": "0.5 1 0.5 0.5 0.5 0.5 0.5",
+          "sources": [
+            "P001",
+            "P023",
+            "P025"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.25 0.5 0.5 0.5 0.25 0.5 0.5 r:1",
+          "sources": [
+            "P016"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 0.25 0.5 0.5 0.5 r:0.5 1",
+          "sources": [
+            "P008"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.25 r:0.25 0.5 0.5 0.25 r:0.75",
+          "sources": [
+            "P031"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.5 0.5 0.5 0.25 r:0.75",
+          "sources": [
+            "P023"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.5 0.5 0.5 0.5 r:0.5",
+          "sources": [
+            "P037"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.75 0.75 0.25 0.75",
+          "sources": [
+            "P022"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 r:0.5 0.5 0.5 0.5 0.5 0.5",
+          "sources": [
+            "P028"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 1 r:0.5 0.5 0.5 0.25 0.25 0.5",
+          "sources": [
+            "P035"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.75 0.25 0.5 0.5 r:0.75 0.25 0.5 0.5",
+          "sources": [
+            "P024"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.75 0.75 0.25 0.25 0.75 0.75 0.5",
+          "sources": [
+            "P047"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.75 0.75 0.5 0.5 0.5 0.5 0.5",
+          "sources": [
+            "P036"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "r:0.25 0.25 0.5 0.5 0.75 0.75 0.25 0.75",
+          "sources": [
+            "P022"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 5,
+          "rhythm": "0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5",
+          "sources": [
+            "P002",
+            "P014",
+            "P017",
+            "P028",
+            "P037"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 2,
+          "rhythm": "0.25 0.75 0.25 0.75 0.25 0.75 0.25 0.75",
+          "sources": [
+            "P018"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 2,
+          "rhythm": "0.5 0.25 0.25 r:0.5 0.5 0.75 0.5 0.5 0.25",
+          "sources": [
+            "P027"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 0.75 0.5 0.5 0.5 0.5 0.5",
+          "sources": [
+            "P017"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.25 0.25 1 r:0.5 0.25 0.25",
+          "sources": [
+            "P038"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.5 0.25 r:0.25 0.5 0.5 0.5",
+          "sources": [
+            "P043"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.5 0.5 0.5 0.5 r:0.25 0.25",
+          "sources": [
+            "P002"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.75 0.25 0.5 0.5 0.5 0.5 0.5 0.5",
+          "sources": [
+            "P024"
+          ]
+        },
+        {
+          "syllables": 8,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "1 0.5 0.5 0.25 0.25 0.5 0.5 0.5",
+          "sources": [
+            "P003"
+          ]
+        },
+        {
+          "syllables": 9,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 0.25 0.25 0.25 0.25 0.25 0.5 r:0.5 1",
+          "sources": [
+            "P008"
+          ]
+        },
+        {
+          "syllables": 9,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 0.25 0.5 0.5 0.5 0.25 0.75 0.25 r:0.25",
+          "sources": [
+            "P041"
+          ]
+        },
+        {
+          "syllables": 9,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.25 0.25 1 0.5 0.25 0.25",
+          "sources": [
+            "P011"
+          ]
+        },
+        {
+          "syllables": 13,
+          "beats": 4.0,
+          "count": 1,
+          "rhythm": "0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 r:0.75",
+          "sources": [
+            "P042"
+          ]
+        }
+      ]
+    },
+    "2/4": {
+      "meter": "2/4",
+      "bar_beats": 2.0,
+      "phrases": 23,
+      "skipped": 25,
+      "skipped_ids": [
+        "P001",
+        "P005",
+        "P006",
+        "P009",
+        "P010",
+        "P012",
+        "P013",
+        "P015",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P025",
+        "P026",
+        "P029",
+        "P030",
+        "P032",
+        "P040",
+        "P041",
+        "P042",
+        "P043",
+        "P044",
+        "P045",
+        "P046",
+        "P048"
+      ],
+      "sung_bars": 92,
+      "shapes": [
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 14,
+          "rhythm": "1 1",
+          "sources": [
+            "P003",
+            "P004",
+            "P007",
+            "P033",
+            "P034"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 3,
+          "rhythm": "0.5 1 r:0.5",
+          "sources": [
+            "P014",
+            "P035"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "0.5 r:0.5 1",
+          "sources": [
+            "P008"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "1 0.5 r:0.5",
+          "sources": [
+            "P033",
+            "P047"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 r:1",
+          "sources": [
+            "P016"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 1.5",
+          "sources": [
+            "P016"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "1 r:0.5 0.5",
+          "sources": [
+            "P036"
+          ]
+        },
+        {
+          "syllables": 2,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "r:0.5 0.5 1",
+          "sources": [
+            "P003"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 5,
+          "rhythm": "0.5 0.5 0.5 r:0.5",
+          "sources": [
+            "P031",
+            "P037",
+            "P039"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 4,
+          "rhythm": "1 0.5 0.5",
+          "sources": [
+            "P003",
+            "P004",
+            "P039"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 3,
+          "rhythm": "0.75 0.75 0.5",
+          "sources": [
+            "P036",
+            "P047"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 3,
+          "rhythm": "1 r:0.5 0.25 0.25",
+          "sources": [
+            "P011",
+            "P038"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "0.5 0.5 0.25 r:0.75",
+          "sources": [
+            "P023",
+            "P031"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "1.5 0.25 0.25",
+          "sources": [
+            "P011",
+            "P038"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 r:0.5 0.5",
+          "sources": [
+            "P028"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 1 0.5",
+          "sources": [
+            "P023"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.75 0.25 1",
+          "sources": [
+            "P014"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "r:0.25 0.25 1 0.5",
+          "sources": [
+            "P016"
+          ]
+        },
+        {
+          "syllables": 3,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "r:0.75 0.25 0.5 0.5",
+          "sources": [
+            "P024"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 21,
+          "rhythm": "0.5 0.5 0.5 0.5",
+          "sources": [
+            "P002",
+            "P014",
+            "P017",
+            "P023",
+            "P024",
+            "P028",
+            "P033",
+            "P035",
+            "P036",
+            "P037"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 4,
+          "rhythm": "0.25 0.75 0.25 0.75",
+          "sources": [
+            "P018"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "0.5 0.25 0.25 r:0.5 0.5",
+          "sources": [
+            "P027"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "0.75 0.25 0.5 0.5",
+          "sources": [
+            "P024"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "0.75 0.5 0.5 0.25",
+          "sources": [
+            "P027"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 0.75 0.5",
+          "sources": [
+            "P017"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 0.25 r:0.25",
+          "sources": [
+            "P031"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.5 r:0.25 0.25",
+          "sources": [
+            "P002"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.75 0.75 0.25 0.25",
+          "sources": [
+            "P047"
+          ]
+        },
+        {
+          "syllables": 4,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "1 0.5 0.25 0.25",
+          "sources": [
+            "P011"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 2.0,
+          "count": 2,
+          "rhythm": "0.5 0.5 0.5 0.25 0.25",
+          "sources": [
+            "P011",
+            "P038"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.25 0.25 0.5 0.5 0.5",
+          "sources": [
+            "P003"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.25 0.5 0.5 0.5 0.25",
+          "sources": [
+            "P016"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 0.25 0.5 0.5",
+          "sources": [
+            "P008"
+          ]
+        },
+        {
+          "syllables": 5,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.5 0.25 0.25 0.5",
+          "sources": [
+            "P035"
+          ]
+        },
+        {
+          "syllables": 7,
+          "beats": 2.0,
+          "count": 1,
+          "rhythm": "0.5 0.25 0.25 0.25 0.25 0.25 0.25",
+          "sources": [
+            "P008"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "bands": {
+    "chord_distinct_min": {
+      "min": 4.5,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "ins_active_max": {
+      "max": 0.5,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "leap_ratio_max": {
+      "max": 0.21,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "long_note_share_max": {
+      "max": 0.1,
+      "why": "n=4 SheetSage2 LoRA takes; observed 0.2-1.3% of notes, measured in seconds. A ceiling from data, not a target; JSON/--verbose only."
+    },
+    "onsets_per_beat_max": {
+      "max": 2.17,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "repeat_ratio_min": {
+      "min": 0.25,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "rest_ratio_min": {
+      "min": 0.23,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "rhythm_variety_min": {
+      "min": 0.28,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "seconds_per_lyric_line": {
+      "max": 8.57,
+      "min": 6.52,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "step_ratio_max": {
+      "max": 0.69,
+      "why": "n=22 rated fixtures (16 good, 6 weak); midpoint of the measured gap. Reference only, not a target; JSON/--verbose only."
+    },
+    "syllables_per_second": {
+      "max": 2.51,
+      "min": 1.51,
+      "why": "n=4 SheetSage2 LoRA takes of one poem. Reference only, not a target; JSON/--verbose only."
+    },
+    "vocal_span_max": {
+      "max": 24.0,
+      "why": "n=4 SheetSage2 LoRA takes; the liked 177 median is 24 st. Reference only, not a target; JSON/--verbose only."
+    }
+  },
+  "defaults": {
+    "bars_per_shatr": 4,
+    "harmonic_rhythm_bars": 2,
+    "key": "Dm",
+    "meter": "2/4",
+    "progression": [
+      "Dm",
+      "Gm",
+      "C",
+      "F",
+      "Bb",
+      "Am",
+      "Am7",
+      "A"
+    ],
+    "progression_source": "goldfish_lora_2-4_74bpm.abc",
+    "progression_why": "n=1 first-appearance order in goldfish_lora_2-4_74bpm.abc. Reference only, not a target; the starting progression stays silent in default output.",
+    "short_line_syllables": 8,
+    "tempo": 74,
+    "vocal_range": [
+      51,
+      91
+    ],
+    "vocal_range_default": [
+      51,
+      91
+    ],
+    "vocal_range_why": "Liked 177 reference: lowest vocal note 53, highest 89 (n=177 SheetSage2 transcriptions). The gate is [51, 91], a two-semitone margin; it is not a tessitura target. The skeleton writes this range, and the melody may use any note inside it.",
+    "vocal_span_max": 24
+  },
+  "duration_window": {
+    "cap_round_s": 10,
+    "letters_max": 800,
+    "letters_min": 400,
+    "max_margin_s": 5,
+    "min_floor_frac": 0.2,
+    "notice_letters_max": 829,
+    "notice_letters_min": 328,
+    "quantile": 0.95,
+    "why": "Fit measured on the 177 liked SheetSage2 scores. The window is a reference, not a gate. The p95 fit rounded to ten seconds is the cap; max is five seconds under it, min is 80% of the cap rounded down. The composer sets the tempo and the non-vocal share."
+  },
+  "files": [
+    {
+      "bars": 132,
+      "ceiling_seconds": 285,
+      "chord_changes_per_bar": 0.432,
+      "chord_distinct": 8,
+      "chord_symbols": [
+        "A",
+        "Am",
+        "Am7",
+        "Bb",
+        "C",
+        "Dm",
+        "F",
+        "Gm"
+      ],
+      "chord_vocabulary": [
+        "Dm",
+        "Gm",
+        "C",
+        "F",
+        "Bb",
+        "Am",
+        "Am7",
+        "A"
+      ],
+      "chorus_density": null,
+      "chorus_lift": null,
+      "chorus_median": null,
+      "chorus_peak": null,
+      "contour_overlap": null,
+      "file": "goldfish_lora_2-4_74bpm.abc",
+      "full_bar_answer_ratio": 0.7692,
+      "full_bar_rest_answered": 10,
+      "full_bar_rest_count": 13,
+      "in_bar_gap_answer_ratio": 0.3793,
+      "in_bar_gap_answered": 22,
+      "in_bar_gap_count": 58,
+      "included_in_profile": true,
+      "ins_active_ratio": 0.242,
+      "ins_under_vocal": 0.185,
+      "key": "Dm",
+      "leap_ratio": 0.18,
+      "long_note_share": 0.013,
+      "longest_run_seconds": 11.96,
+      "meter": "2/4",
+      "note_count": 519,
+      "notes_per_second": 2.566,
+      "notes_per_syllable": 1.301,
+      "onsets_per_beat": 1.973,
+      "over_ceiling_seconds": -71.8,
+      "repeat_ratio": 0.336,
+      "rest_ratio": 0.287,
+      "rhythm_variety": 0.454,
+      "seconds_per_lyric_line": 7.22,
+      "seconds_per_syllable": 0.534,
+      "section_lengths": null,
+      "section_metrics_status": "unlabelled",
+      "step_ratio": 0.485,
+      "sung_span_seconds": 202.3,
+      "syllables_per_second": 1.972,
+      "syllables_per_sung_bar": 3.35,
+      "tempo": 74,
+      "total_minutes": 3.55,
+      "total_seconds": 213.24,
+      "verse_density": null,
+      "verse_median": null,
+      "vocal_high": 86,
+      "vocal_low": 62,
+      "vocal_span": 24
+    },
+    {
+      "bars": 163,
+      "ceiling_seconds": 285,
+      "chord_changes_per_bar": 0.429,
+      "chord_distinct": 6,
+      "chord_symbols": [
+        "A",
+        "Am",
+        "Bb",
+        "C",
+        "Dm",
+        "Gm"
+      ],
+      "chord_vocabulary": [
+        "Dm",
+        "C",
+        "Gm",
+        "Bb",
+        "Am",
+        "A"
+      ],
+      "chorus_density": null,
+      "chorus_lift": null,
+      "chorus_median": null,
+      "chorus_peak": null,
+      "contour_overlap": null,
+      "file": "hog_lora_2-4_75bpm.abc",
+      "full_bar_answer_ratio": 0.7907,
+      "full_bar_rest_answered": 34,
+      "full_bar_rest_count": 43,
+      "in_bar_gap_answer_ratio": 0.3273,
+      "in_bar_gap_answered": 18,
+      "in_bar_gap_count": 55,
+      "included_in_profile": true,
+      "ins_active_ratio": 0.319,
+      "ins_under_vocal": 0.15,
+      "key": "Dm",
+      "leap_ratio": 0.147,
+      "long_note_share": 0.006,
+      "longest_run_seconds": 11.8,
+      "meter": "2/4",
+      "note_count": 485,
+      "notes_per_second": 2.161,
+      "notes_per_syllable": 1.216,
+      "onsets_per_beat": 1.497,
+      "over_ceiling_seconds": -25.8,
+      "repeat_ratio": 0.424,
+      "rest_ratio": 0.448,
+      "rhythm_variety": 0.325,
+      "seconds_per_lyric_line": 8.01,
+      "seconds_per_syllable": 0.65,
+      "section_lengths": null,
+      "section_metrics_status": "unlabelled",
+      "step_ratio": 0.43,
+      "sung_span_seconds": 224.4,
+      "syllables_per_second": 1.778,
+      "syllables_per_sung_bar": 3.33,
+      "tempo": 75,
+      "total_minutes": 4.32,
+      "total_seconds": 259.2,
+      "verse_density": null,
+      "verse_median": null,
+      "vocal_high": 82,
+      "vocal_low": 69,
+      "vocal_span": 13
+    },
+    {
+      "bars": 92,
+      "ceiling_seconds": 285,
+      "chord_changes_per_bar": 0.815,
+      "chord_distinct": 7,
+      "chord_symbols": [
+        "A",
+        "Am",
+        "Bb",
+        "C",
+        "Dm",
+        "F",
+        "Gm"
+      ],
+      "chord_vocabulary": [
+        "Dm",
+        "Gm",
+        "C",
+        "F",
+        "Bb",
+        "Am",
+        "A"
+      ],
+      "chorus_density": null,
+      "chorus_lift": null,
+      "chorus_median": null,
+      "chorus_peak": null,
+      "contour_overlap": null,
+      "file": "shellfish_lora_4-4_77bpm.abc",
+      "full_bar_answer_ratio": 0.8788,
+      "full_bar_rest_answered": 29,
+      "full_bar_rest_count": 33,
+      "in_bar_gap_answer_ratio": 0.3235,
+      "in_bar_gap_answered": 11,
+      "in_bar_gap_count": 34,
+      "included_in_profile": true,
+      "ins_active_ratio": 0.435,
+      "ins_under_vocal": 0.186,
+      "key": "Dm",
+      "leap_ratio": 0.148,
+      "long_note_share": 0.002,
+      "longest_run_seconds": 10.71,
+      "meter": "4/4",
+      "note_count": 466,
+      "notes_per_second": 2.348,
+      "notes_per_syllable": 1.168,
+      "onsets_per_beat": 1.277,
+      "over_ceiling_seconds": -0.6,
+      "repeat_ratio": 0.353,
+      "rest_ratio": 0.54,
+      "rhythm_variety": 0.525,
+      "seconds_per_lyric_line": 7.09,
+      "seconds_per_syllable": 0.713,
+      "section_lengths": null,
+      "section_metrics_status": "unlabelled",
+      "step_ratio": 0.499,
+      "sung_span_seconds": 198.51,
+      "syllables_per_second": 2.01,
+      "syllables_per_sung_bar": 6.76,
+      "tempo": 77,
+      "total_minutes": 4.74,
+      "total_seconds": 284.42,
+      "verse_density": null,
+      "verse_median": null,
+      "vocal_high": 84,
+      "vocal_low": 67,
+      "vocal_span": 17
+    },
+    {
+      "bars": 142,
+      "ceiling_seconds": 285,
+      "chord_changes_per_bar": 0.451,
+      "chord_distinct": 7,
+      "chord_symbols": [
+        "A",
+        "Am",
+        "Bb",
+        "C",
+        "Dm",
+        "F",
+        "Gm"
+      ],
+      "chord_vocabulary": [
+        "Dm",
+        "Gm",
+        "C",
+        "F",
+        "Bb",
+        "A",
+        "Am"
+      ],
+      "chorus_density": null,
+      "chorus_lift": null,
+      "chorus_median": null,
+      "chorus_peak": null,
+      "contour_overlap": null,
+      "file": "vulture_lora_2-4_70bpm.abc",
+      "full_bar_answer_ratio": 0.7826,
+      "full_bar_rest_answered": 18,
+      "full_bar_rest_count": 23,
+      "in_bar_gap_answer_ratio": 0.0615,
+      "in_bar_gap_answered": 4,
+      "in_bar_gap_count": 65,
+      "included_in_profile": true,
+      "ins_active_ratio": 0.155,
+      "ins_under_vocal": 0.034,
+      "key": "Dm",
+      "leap_ratio": 0.175,
+      "long_note_share": 0.006,
+      "longest_run_seconds": 7.07,
+      "meter": "2/4",
+      "note_count": 493,
+      "notes_per_second": 2.442,
+      "notes_per_syllable": 1.236,
+      "onsets_per_beat": 1.748,
+      "over_ceiling_seconds": -43.3,
+      "repeat_ratio": 0.388,
+      "rest_ratio": 0.368,
+      "rhythm_variety": 0.471,
+      "seconds_per_lyric_line": 7.21,
+      "seconds_per_syllable": 0.606,
+      "section_lengths": null,
+      "section_metrics_status": "unlabelled",
+      "step_ratio": 0.437,
+      "sung_span_seconds": 201.86,
+      "syllables_per_second": 1.977,
+      "syllables_per_sung_bar": 3.35,
+      "tempo": 70,
+      "total_minutes": 4.03,
+      "total_seconds": 241.71,
+      "verse_density": null,
+      "verse_median": null,
+      "vocal_high": 81,
+      "vocal_low": 69,
+      "vocal_span": 12
+    }
+  ],
+  "lyrics": {
+    "file": "lyrics_only.txt",
+    "letters": 571,
+    "lines": 28,
+    "syllables": 399
+  },
+  "metrics": {
+    "chord_changes_per_bar": {
+      "max": 0.815,
+      "median": 0.442,
+      "min": 0.429,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.432,
+        "hog_lora_2-4_75bpm.abc": 0.429,
+        "shellfish_lora_4-4_77bpm.abc": 0.815,
+        "vulture_lora_2-4_70bpm.abc": 0.451
+      }
+    },
+    "chord_distinct": {
+      "max": 8,
+      "median": 7.0,
+      "min": 6,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 8,
+        "hog_lora_2-4_75bpm.abc": 6,
+        "shellfish_lora_4-4_77bpm.abc": 7,
+        "vulture_lora_2-4_70bpm.abc": 7
+      }
+    },
+    "chorus_density": {
+      "evidence": "one_file",
+      "max": 1.992,
+      "median": 1.992,
+      "min": 1.992,
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": null,
+        "goldfish_sectioned.abc": 1.992,
+        "hog_lora_2-4_75bpm.abc": null,
+        "shellfish_lora_4-4_77bpm.abc": null,
+        "vulture_lora_2-4_70bpm.abc": null
+      }
+    },
+    "chorus_lift": {
+      "evidence": "one_file",
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": null,
+        "goldfish_sectioned.abc": 0.0,
+        "hog_lora_2-4_75bpm.abc": null,
+        "shellfish_lora_4-4_77bpm.abc": null,
+        "vulture_lora_2-4_70bpm.abc": null
+      }
+    },
+    "chorus_median": {
+      "evidence": "one_file",
+      "max": 74,
+      "median": 74,
+      "min": 74,
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": null,
+        "goldfish_sectioned.abc": 74,
+        "hog_lora_2-4_75bpm.abc": null,
+        "shellfish_lora_4-4_77bpm.abc": null,
+        "vulture_lora_2-4_70bpm.abc": null
+      }
+    },
+    "chorus_peak": {
+      "evidence": "one_file",
+      "max": 86,
+      "median": 86,
+      "min": 86,
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": null,
+        "goldfish_sectioned.abc": 86,
+        "hog_lora_2-4_75bpm.abc": null,
+        "shellfish_lora_4-4_77bpm.abc": null,
+        "vulture_lora_2-4_70bpm.abc": null
+      }
+    },
+    "contour_overlap": {
+      "evidence": "one_file",
+      "max": 0.329,
+      "median": 0.329,
+      "min": 0.329,
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": null,
+        "goldfish_sectioned.abc": 0.329,
+        "hog_lora_2-4_75bpm.abc": null,
+        "shellfish_lora_4-4_77bpm.abc": null,
+        "vulture_lora_2-4_70bpm.abc": null
+      }
+    },
+    "full_bar_answer_ratio": {
+      "max": 0.879,
+      "median": 0.787,
+      "min": 0.769,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.7692,
+        "hog_lora_2-4_75bpm.abc": 0.7907,
+        "shellfish_lora_4-4_77bpm.abc": 0.8788,
+        "vulture_lora_2-4_70bpm.abc": 0.7826
+      }
+    },
+    "in_bar_gap_answer_ratio": {
+      "max": 0.379,
+      "median": 0.325,
+      "min": 0.061,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.3793,
+        "hog_lora_2-4_75bpm.abc": 0.3273,
+        "shellfish_lora_4-4_77bpm.abc": 0.3235,
+        "vulture_lora_2-4_70bpm.abc": 0.0615
+      }
+    },
+    "ins_active_ratio": {
+      "max": 0.435,
+      "median": 0.28,
+      "min": 0.155,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.242,
+        "hog_lora_2-4_75bpm.abc": 0.319,
+        "shellfish_lora_4-4_77bpm.abc": 0.435,
+        "vulture_lora_2-4_70bpm.abc": 0.155
+      }
+    },
+    "ins_under_vocal": {
+      "max": 0.186,
+      "median": 0.167,
+      "min": 0.034,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.185,
+        "hog_lora_2-4_75bpm.abc": 0.15,
+        "shellfish_lora_4-4_77bpm.abc": 0.186,
+        "vulture_lora_2-4_70bpm.abc": 0.034
+      }
+    },
+    "leap_ratio": {
+      "max": 0.18,
+      "median": 0.161,
+      "min": 0.147,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.18,
+        "hog_lora_2-4_75bpm.abc": 0.147,
+        "shellfish_lora_4-4_77bpm.abc": 0.148,
+        "vulture_lora_2-4_70bpm.abc": 0.175
+      }
+    },
+    "long_note_share": {
+      "max": 0.013,
+      "median": 0.006,
+      "min": 0.002,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.013,
+        "hog_lora_2-4_75bpm.abc": 0.006,
+        "shellfish_lora_4-4_77bpm.abc": 0.002,
+        "vulture_lora_2-4_70bpm.abc": 0.006
+      }
+    },
+    "longest_run_seconds": {
+      "max": 11.96,
+      "median": 11.255,
+      "min": 7.07,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 11.96,
+        "hog_lora_2-4_75bpm.abc": 11.8,
+        "shellfish_lora_4-4_77bpm.abc": 10.71,
+        "vulture_lora_2-4_70bpm.abc": 7.07
+      }
+    },
+    "notes_per_second": {
+      "max": 2.566,
+      "median": 2.395,
+      "min": 2.161,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 2.566,
+        "hog_lora_2-4_75bpm.abc": 2.161,
+        "shellfish_lora_4-4_77bpm.abc": 2.348,
+        "vulture_lora_2-4_70bpm.abc": 2.442
+      }
+    },
+    "notes_per_syllable": {
+      "max": 1.301,
+      "median": 1.226,
+      "min": 1.168,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 1.301,
+        "hog_lora_2-4_75bpm.abc": 1.216,
+        "shellfish_lora_4-4_77bpm.abc": 1.168,
+        "vulture_lora_2-4_70bpm.abc": 1.236
+      }
+    },
+    "onsets_per_beat": {
+      "max": 1.973,
+      "median": 1.623,
+      "min": 1.277,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 1.973,
+        "hog_lora_2-4_75bpm.abc": 1.497,
+        "shellfish_lora_4-4_77bpm.abc": 1.277,
+        "vulture_lora_2-4_70bpm.abc": 1.748
+      }
+    },
+    "repeat_ratio": {
+      "max": 0.424,
+      "median": 0.37,
+      "min": 0.336,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.336,
+        "hog_lora_2-4_75bpm.abc": 0.424,
+        "shellfish_lora_4-4_77bpm.abc": 0.353,
+        "vulture_lora_2-4_70bpm.abc": 0.388
+      }
+    },
+    "rest_ratio": {
+      "max": 0.54,
+      "median": 0.408,
+      "min": 0.287,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.287,
+        "hog_lora_2-4_75bpm.abc": 0.448,
+        "shellfish_lora_4-4_77bpm.abc": 0.54,
+        "vulture_lora_2-4_70bpm.abc": 0.368
+      }
+    },
+    "rhythm_variety": {
+      "max": 0.525,
+      "median": 0.463,
+      "min": 0.325,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.454,
+        "hog_lora_2-4_75bpm.abc": 0.325,
+        "shellfish_lora_4-4_77bpm.abc": 0.525,
+        "vulture_lora_2-4_70bpm.abc": 0.471
+      }
+    },
+    "seconds_per_lyric_line": {
+      "max": 8.01,
+      "median": 7.215,
+      "min": 7.09,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 7.22,
+        "hog_lora_2-4_75bpm.abc": 8.01,
+        "shellfish_lora_4-4_77bpm.abc": 7.09,
+        "vulture_lora_2-4_70bpm.abc": 7.21
+      }
+    },
+    "section_lengths": {
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "bridge": {
+          "evidence": "one_file",
+          "max": 9,
+          "median": 9,
+          "min": 9,
+          "n": 1,
+          "values": [
+            9
+          ]
+        },
+        "chorus": {
+          "evidence": "one_file",
+          "max": 24,
+          "median": 24,
+          "min": 24,
+          "n": 1,
+          "values": [
+            24
+          ]
+        },
+        "chorus_2": {
+          "evidence": "one_file",
+          "max": 42,
+          "median": 42,
+          "min": 42,
+          "n": 1,
+          "values": [
+            42
+          ]
+        },
+        "intro": {
+          "evidence": "one_file",
+          "max": 17,
+          "median": 17,
+          "min": 17,
+          "n": 1,
+          "values": [
+            17
+          ]
+        },
+        "verse": {
+          "evidence": "one_file",
+          "max": 40,
+          "median": 40,
+          "min": 40,
+          "n": 1,
+          "values": [
+            40
+          ]
+        }
+      }
+    },
+    "step_ratio": {
+      "max": 0.499,
+      "median": 0.461,
+      "min": 0.43,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 0.485,
+        "hog_lora_2-4_75bpm.abc": 0.43,
+        "shellfish_lora_4-4_77bpm.abc": 0.499,
+        "vulture_lora_2-4_70bpm.abc": 0.437
+      }
+    },
+    "syllables_per_second": {
+      "max": 2.01,
+      "median": 1.974,
+      "min": 1.778,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 1.972,
+        "hog_lora_2-4_75bpm.abc": 1.778,
+        "shellfish_lora_4-4_77bpm.abc": 2.01,
+        "vulture_lora_2-4_70bpm.abc": 1.977
+      }
+    },
+    "total_minutes": {
+      "max": 4.74,
+      "median": 4.175,
+      "min": 3.55,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 3.55,
+        "hog_lora_2-4_75bpm.abc": 4.32,
+        "shellfish_lora_4-4_77bpm.abc": 4.74,
+        "vulture_lora_2-4_70bpm.abc": 4.03
+      }
+    },
+    "verse_density": {
+      "evidence": "one_file",
+      "max": 2.375,
+      "median": 2.375,
+      "min": 2.375,
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": null,
+        "goldfish_sectioned.abc": 2.375,
+        "hog_lora_2-4_75bpm.abc": null,
+        "shellfish_lora_4-4_77bpm.abc": null,
+        "vulture_lora_2-4_70bpm.abc": null
+      }
+    },
+    "verse_median": {
+      "evidence": "one_file",
+      "max": 74.0,
+      "median": 74.0,
+      "min": 74.0,
+      "n": 1,
+      "status": "measured",
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": null,
+        "goldfish_sectioned.abc": 74.0,
+        "hog_lora_2-4_75bpm.abc": null,
+        "shellfish_lora_4-4_77bpm.abc": null,
+        "vulture_lora_2-4_70bpm.abc": null
+      }
+    },
+    "vocal_high": {
+      "max": 86,
+      "median": 83.0,
+      "min": 81,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 86,
+        "hog_lora_2-4_75bpm.abc": 82,
+        "shellfish_lora_4-4_77bpm.abc": 84,
+        "vulture_lora_2-4_70bpm.abc": 81
+      }
+    },
+    "vocal_low": {
+      "max": 69,
+      "median": 68.0,
+      "min": 62,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 62,
+        "hog_lora_2-4_75bpm.abc": 69,
+        "shellfish_lora_4-4_77bpm.abc": 67,
+        "vulture_lora_2-4_70bpm.abc": 69
+      }
+    },
+    "vocal_span": {
+      "max": 24,
+      "median": 15.0,
+      "min": 12,
+      "n": 4,
+      "values": {
+        "goldfish_lora_2-4_74bpm.abc": 24,
+        "hog_lora_2-4_75bpm.abc": 13,
+        "shellfish_lora_4-4_77bpm.abc": 17,
+        "vulture_lora_2-4_70bpm.abc": 12
+      }
+    }
+  },
+  "progression_by_maqam": {
+    "ajam": {
+      "harmonic_rhythm_bars": 2,
+      "key": "Bb",
+      "progression": [
+        "Bb",
+        "Eb",
+        "F",
+        "Gm",
+        "Cm",
+        "Dm",
+        "Bb/F",
+        "F7"
+      ],
+      "source": "one Ajam run (session 14), final chord set; n=1",
+      "why": "n=1 measured run. Reference only, not a target; the order stays silent in default output."
+    },
+    "kurd": {
+      "harmonic_rhythm_bars": 2,
+      "key": "Dm",
+      "progression": [
+        "Dm",
+        "Eb",
+        "Gm",
+        "C",
+        "Bb",
+        "F"
+      ],
+      "source": "six uploaded scores (Run A rounds 2-3, Run B round 3)",
+      "why": "n=6 uploaded scores from two independent runs. Reference only, not a target; the order stays silent in default output."
+    }
+  },
+  "schema": "target_profile/2",
+  "source": [
+    "goldfish_lora_2-4_74bpm.abc",
+    "hog_lora_2-4_75bpm.abc",
+    "shellfish_lora_4-4_77bpm.abc",
+    "vulture_lora_2-4_70bpm.abc"
+  ],
+  "status": "provisional",
+  "version": "0.2.6",
+  "why": "Reference statistics, not targets. Measured on the owner's SheetSage2 transcriptions and the 177 liked reference scores; one transcriber, so distributions may be narrow. 0.2.19 keeps every number in the JSON and under --verbose and prints none of them on the default card.",
+  "observation_note": "Band values are optional reference observations, not targets. In 0.3.16 call_response is reported as separate full-bar answer and in-bar gap answer ratios; no call_response or ins_under_vocal band is used."
+}

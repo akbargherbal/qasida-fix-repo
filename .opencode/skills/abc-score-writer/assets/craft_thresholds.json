@@ -1,0 +1,69 @@
+{
+  "version": "0.3.21",
+  "status": "provisional",
+  "why": "Reference thresholds, not targets. The line/bayt and breath checks were calibrated on four hand-written scores (one singable, three with the reported aimless-scalar defect). The long-note and rhythm-variety bands repeat the four SheetSage2 LoRA takes in assets/target_profile.json. Everything here stays in the JSON and under --verbose; the default card prints none of it.",
+  "calibration": {
+    "long_note_share": {
+      "excellent": 0.26,
+      "07": 0.03,
+      "11": 0.07,
+      "16": 0.08
+    },
+    "verse_bars": {
+      "excellent": [
+        28,
+        32
+      ],
+      "07": [
+        22,
+        17
+      ],
+      "11": [
+        26,
+        21
+      ],
+      "16": [
+        22,
+        17
+      ]
+    },
+    "target": {
+      "source": "assets/target_profile.json",
+      "long_note_share_max": 0.1,
+      "rhythm_variety_min": 0.28,
+      "note": "n=4 SheetSage2 LoRA takes of one poem; reference only, not a target."
+    }
+  },
+  "thresholds": {
+    "long_note_seconds": 1.0,
+    "long_note_share_max": 0.1,
+    "long_note_share_max_melismatic": 0.1,
+    "line_bars_allowed": [
+      2,
+      4,
+      5
+    ],
+    "bayt_bars": [
+      8,
+      10
+    ],
+    "breath_rest_min": 0.5,
+    "phrase_break_beats": 1.5,
+    "min_phrase_notes": 2,
+    "verse_register_range_min": 12,
+    "rhythm_variety_min": 0.28,
+    "contour_overlap_max": 0.8,
+    "very_short_note_seconds": 0.15,
+    "phrasing": 1,
+    "tessitura_chorus": 3.0,
+    "tessitura_outer": 2.0,
+    "variation_bars": 0.28,
+    "variation_cadences": 3,
+    "counterpoint_pitches": 3,
+    "climax_margin": 2.0
+  },
+  "variety": {
+    "provisional": true,
+    "calibration": "whole-song ratio calibrated on the four LoRA files; per-kind ratio remains provisional. Reference only, not a target."
+  }
+}
