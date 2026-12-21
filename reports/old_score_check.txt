@@ -1,0 +1,24 @@
+intro        Ins    bars= 12 notes=  24 odd=4 max_repeat=2
+intro        Vocal  bars= 12 notes=  22 odd=4 max_repeat=2
+verse_1      Ins    bars=  9 notes=  12 odd=0 max_repeat=2
+verse_1      Vocal  bars=  9 notes=  23 odd=4 max_repeat=2
+interlude_1  Ins    bars=  4 notes=  15 odd=0 max_repeat=1
+interlude_1  Vocal  bars=  4 notes=   0 odd=0 max_repeat=0
+chorus_1     Ins    bars= 18 notes=  24 odd=0 max_repeat=4
+chorus_1     Vocal  bars= 18 notes=  50 odd=18 max_repeat=2
+verse_2      Ins    bars= 41 notes=  52 odd=0 max_repeat=10
+verse_2      Vocal  bars= 41 notes= 120 odd=44 max_repeat=4
+verse_3      Ins    bars= 43 notes=  55 odd=6 max_repeat=10
+verse_3      Vocal  bars= 43 notes= 116 odd=34 max_repeat=3
+interlude_2  Ins    bars=  4 notes=  14 odd=0 max_repeat=1
+interlude_2  Vocal  bars=  4 notes=   0 odd=0 max_repeat=0
+chorus_2     Ins    bars= 18 notes=  40 odd=0 max_repeat=8
+chorus_2     Vocal  bars= 18 notes=  53 odd=20 max_repeat=2
+verse_4      Ins    bars= 42 notes=  56 odd=0 max_repeat=10
+verse_4      Vocal  bars= 42 notes= 117 odd=36 max_repeat=3
+interlude_3  Ins    bars=  4 notes=  14 odd=0 max_repeat=2
+interlude_3  Vocal  bars=  4 notes=   0 odd=0 max_repeat=0
+outro        Ins    bars= 13 notes=  24 odd=0 max_repeat=4
+outro        Vocal  bars= 13 notes=  24 odd=2 max_repeat=1
+total bars=208 duration=293.6s
+OK

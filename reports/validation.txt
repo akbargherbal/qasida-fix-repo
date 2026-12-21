@@ -1,0 +1,62 @@
+## check_score.py --old --lyrics --max-seconds 300
+intro        Ins    bars=  9 notes=  35 odd=0 max_repeat=2
+intro        Vocal  bars=  9 notes=  18 odd=0 max_repeat=1
+verse_1      Ins    bars=  9 notes=   6 odd=0 max_repeat=2
+verse_1      Vocal  bars=  9 notes=  18 odd=0 max_repeat=1
+interlude_1  Ins    bars=  3 notes=  10 odd=0 max_repeat=1
+interlude_1  Vocal  bars=  3 notes=   0 odd=0 max_repeat=0
+chorus_1     Ins    bars= 18 notes=  13 odd=0 max_repeat=5
+chorus_1     Vocal  bars= 18 notes=  37 odd=0 max_repeat=3
+verse_2      Ins    bars= 45 notes=  22 odd=0 max_repeat=4
+verse_2      Vocal  bars= 45 notes=  94 odd=0 max_repeat=3
+verse_3      Ins    bars= 44 notes=  18 odd=0 max_repeat=4
+verse_3      Vocal  bars= 44 notes=  96 odd=0 max_repeat=5
+interlude_2  Ins    bars=  2 notes=   7 odd=0 max_repeat=1
+interlude_2  Vocal  bars=  2 notes=   0 odd=0 max_repeat=0
+chorus_2     Ins    bars= 18 notes=  13 odd=0 max_repeat=5
+chorus_2     Vocal  bars= 18 notes=  37 odd=0 max_repeat=2
+verse_4      Ins    bars= 45 notes=  22 odd=0 max_repeat=4
+verse_4      Vocal  bars= 45 notes=  96 odd=0 max_repeat=3
+interlude_3  Ins    bars=  2 notes=   7 odd=0 max_repeat=1
+interlude_3  Vocal  bars=  2 notes=   0 odd=0 max_repeat=0
+outro        Ins    bars= 13 notes=  16 odd=0 max_repeat=3
+outro        Vocal  bars= 13 notes=  20 odd=0 max_repeat=1
+total bars=208 duration=293.6s
+intro/Vocal: pitches CHANGED from note 1 (notes 22 -> 18)
+intro/Ins: pitches CHANGED from note 1 (notes 24 -> 35)
+verse_1/Vocal: pitches CHANGED from note 4 (notes 23 -> 18)
+verse_1/Ins: pitches CHANGED from note 1 (notes 12 -> 6)
+interlude_1/Ins: pitches CHANGED from note 1 (notes 15 -> 10)
+chorus_1/Vocal: pitches CHANGED from note 1 (notes 50 -> 37)
+chorus_1/Ins: pitches CHANGED from note 1 (notes 24 -> 13)
+verse_2/Vocal: pitches CHANGED from note 1 (notes 120 -> 94)
+verse_2/Ins: pitches CHANGED from note 1 (notes 52 -> 22)
+verse_3/Vocal: pitches CHANGED from note 1 (notes 116 -> 96)
+verse_3/Ins: pitches CHANGED from note 1 (notes 55 -> 18)
+interlude_2/Ins: pitches CHANGED from note 1 (notes 14 -> 7)
+chorus_2/Vocal: pitches CHANGED from note 1 (notes 53 -> 37)
+chorus_2/Ins: pitches CHANGED from note 1 (notes 40 -> 13)
+verse_4/Vocal: pitches CHANGED from note 1 (notes 117 -> 96)
+verse_4/Ins: pitches CHANGED from note 1 (notes 56 -> 22)
+interlude_3/Ins: pitches CHANGED from note 8 (notes 14 -> 7)
+outro/Vocal: pitches CHANGED from note 1 (notes 24 -> 20)
+outro/Ins: pitches CHANGED from note 1 (notes 24 -> 16)
+intro: syllables=18 vocal notes=18
+verse_1: syllables=18 vocal notes=18
+interlude_1: syllables=0 vocal notes=0
+chorus_1: syllables=37 vocal notes=37
+verse_2: syllables=94 vocal notes=94
+verse_3: syllables=96 vocal notes=96
+interlude_2: syllables=0 vocal notes=0
+chorus_2: syllables=37 vocal notes=37
+  ! verse_4: أُشبعت هاء بَوَّأْتُهُ؛ راجع إن كانت أصلية
+  ! verse_4: أُشبعت هاء أَلْبَسْتُهُ؛ راجع إن كانت أصلية
+  ! verse_4: أُشبعت هاء أَثْوَابَهُ؛ راجع إن كانت أصلية
+verse_4: syllables=96 vocal notes=96
+interlude_3: syllables=0 vocal notes=0
+outro: syllables=20 vocal notes=20
+OK
+
+## abc2midi
+4.68 February 18 2022 abc2midi
+writing MIDI file /tmp/qasida-new.mid
