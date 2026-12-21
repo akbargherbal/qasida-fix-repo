@@ -20,7 +20,8 @@ Create a repo with:
 ```
 lyrics/lyrics.txt       # original text, untouched
 source/old.abc          # faulty score, untouched
-tools/                  # check_score.py, syllables.py, build_score.py
+scripts/                # check_score.py, syllables.py
+tools/                  # build_score.py, make_tagged.py
 score/new.abc
 lyrics/tagged.txt
 styles/suno_style.txt   # optional suggestion
@@ -42,8 +43,8 @@ First record the song's existing requirements: total bars and duration, `BPM`/`Q
 Run:
 
 ```bash
-python tools/check_score.py source/old.abc
-python tools/syllables.py lyrics/lyrics.txt
+python scripts/check_score.py source/old.abc
+python scripts/syllables.py lyrics/lyrics.txt
 ```
 
 Record, by section and bar where possible:
@@ -122,12 +123,12 @@ Do not hand-write hundreds of bars. Write `tools/build_score.py` with:
 ## 9. Validate
 
 ```bash
-python tools/check_score.py score/new.abc \
+python scripts/check_score.py score/new.abc \
   --old source/old.abc \
   --lyrics lyrics/tagged.txt \
   --max-seconds <target_seconds>
 abc2midi score/new.abc -o /tmp/new.mid
-python tools/syllables.py lyrics/lyrics.txt
+python scripts/syllables.py lyrics/lyrics.txt
 ```
 
 Also verify:

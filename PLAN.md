@@ -82,7 +82,7 @@ Duration uses the meter-independent formula `seconds_per_bar = (M in whole notes
 3. Generate `lyrics/tagged.txt` with the original 8 user tags preserved and 3 neutral instrumental tags added.
 4. Write `styles/suno_style.txt` as a separate low-priority suggestion.
 5. Validate:
-   - `python tools/check_score.py score/new.abc --old source/old.abc --lyrics lyrics/tagged.txt --max-seconds 300`
+   - `python scripts/check_score.py score/new.abc --old source/old.abc --lyrics lyrics/tagged.txt --max-seconds 300`
    - `abc2midi score/new.abc -o /tmp/new.mid`
    - save output to `reports/validation.txt`.
 6. Commit the result; document the listening caveat.

@@ -10,7 +10,7 @@ MAX_SECONDS="${MAX_SECONDS:-300}"
 
 {
   echo "## check_score.py --old --lyrics --max-seconds $MAX_SECONDS"
-  python3 tools/check_score.py score/new.abc \
+  python3 scripts/check_score.py score/new.abc \
     --old source/old.abc \
     --lyrics lyrics/tagged.txt \
     --max-seconds "$MAX_SECONDS"

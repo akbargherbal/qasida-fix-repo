@@ -10,15 +10,31 @@ lyrics/tagged.txt      one Suno-style tag per score section, Arabic text unchang
 source/old.abc         original faulty score, unchanged
 score/new.abc          repaired two-voice score
 styles/suno_style.txt  suggested Suno style prompt (low-priority hint)
+SKILL.md                the installable arabic-score-fixer skill
+PLAYBOOK.md            reusable plan for the next faulty score + new lyrics
+install.sh             installs the skill into a project's .opencode/skills/
+scripts/check_score.py syllable/bar/duration validator
+scripts/syllables.py   prosodic helper used by check_score.py
+references/diagnosis.md diagnosis checklist used by the skill
 tools/build_score.py   deterministic score generator with built-in checks
 tools/make_tagged.py   builds lyrics/tagged.txt from lyrics.txt
-tools/check_score.py   syllable/bar/duration validator
-tools/syllables.py     prosodic helper used by check_score.py
 tools/validate.sh      regenerate and validate everything
 reports/validation.txt saved validation output
 PLAN.md                the fix plan written before implementation
-PLAYBOOK.md            reusable plan for the next faulty score + new lyrics
 ```
+
+## Install the skill
+
+Install `arabic-score-fixer` into any OpenCode project:
+
+```bash
+bash install.sh --project path/to/a/project
+```
+
+This creates `path/to/a/project/.opencode/skills/arabic-score-fixer/` with
+`SKILL.md`, `PLAYBOOK.md`, its two scripts and `references/diagnosis.md`.
+Use `--force` to replace an existing install, `--global` for
+`~/.config/opencode/skills/arabic-score-fixer/`, or `--list` to list files.
 
 ## What changed
 
