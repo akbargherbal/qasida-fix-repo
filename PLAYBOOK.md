@@ -8,6 +8,10 @@ Use this when given another faulty, repetitive, or incomplete ABC score plus dif
 - The old score is evidence, not a model to copy. Keep its frame (`M`, `L`, `Q`, voice names) and any genuine motif worth preserving; replace material that causes the diagnosed defects.
 - Never edit `lyrics.txt` or `old.abc`. Work from copies in the new repo.
 - If no separate Suno style is given, write one low-priority suggestion after the score, not before it.
+- Every song has its own requirements. Read them in this order: user request → old score headers/body (`M`, `L`, `Q`, `K`, `[K:...]`, total duration) → Suno style → sensible default. Never hardcode 5 minutes, 85 BPM, 2/4, or one maqam for every song.
+  - Duration: target from user, else keep the old score's duration; 5 minutes only as fallback when there is no reference (3.5, 4, 6 minutes are equally normal).
+  - BPM/meter/unit: preserve the old score's `Q`/`M`/`L` unless the user asks to change them.
+  - Maqam/mood: user request first, then existing score key(s), then style; the mood map is only for free choices.
 
 ## 1. Ingest
 
@@ -33,6 +37,8 @@ reports/validation.txt
 
 ## 3. Diagnose the old score
 
+First record the song's existing requirements: total bars and duration, `BPM`/`Q`, `M`, `L`, starting and changing keys (`K` / `[K:...]`), voice names, and any user-specified requirement (duration, tempo, maqam, mood).
+
 Run:
 
 ```bash
@@ -53,14 +59,19 @@ A structural `OK` on the old score is not proof of quality; it only means the ba
 
 ## 4. Budget time and form before composing
 
-Use the meter-correct duration formula:
+Use the meter-independent duration formula (works for any `M` and any `Q:unit=BPM`):
 
 ```
-seconds_per_bar = beats_per_bar × 60 / BPM
-max_bars = floor(max_seconds × BPM / (beats_per_bar × 60))
+seconds_per_bar = (M in whole notes / Q beat unit in whole notes) × 60 / BPM
+max_bars = floor(target_seconds / seconds_per_bar)
 ```
 
-For 2/4 at 85 BPM: 1.4118 s/bar; 300 s allows 212 bars; plan for a margin (for example 208 bars = 293.6 s).
+With `Q:1/4=BPM` this is simply `beats_per_bar × 60 / BPM`. Examples:
+- 2/4 at 85 BPM: 1.4118 s/bar; 300 s allows 212 bars (208 bars = 293.6 s); 6 min allows 255.
+- 4/4 at 120 BPM: 2.0 s/bar; 210 s allows 105 bars.
+- 3/4 at 90 BPM: 2.0 s/bar; 360 s allows 180 bars.
+
+`target_seconds` comes from the requirement extraction in section 0 (user request, else old score duration, else fallback). The bar counts in the suggested allocation below are for a ~5-minute qasida; rescale or add/remove interludes and replies to fit the song's actual duration, BPM, and text length before composing. Use `--max-seconds <target_seconds>` in validation.
 
 Allocate bars per section before writing a melody. Suggested default:
 
@@ -73,10 +84,9 @@ Allocate bars per section before writing a melody. Suggested default:
 
 ## 5. Choose maqamat and roles
 
-- Ajam (`K:Bb`): pride, clarity, refrain, repose.
-- Nahawand (`K:Gm`): seriousness, lyric tenderness, elegy.
-- Hijaz (`K:D phr ^F`): tension, battle, fire.
-- Kurd (`K:Dphr`): lament; do not use quarter tones unless asked.
+- All four maqamat are available on any suitable tonic: **Ajam** (e.g. `K:Bb`, `K:F`, `K:C`), **Nahawand** (e.g. `K:Gm`, `K:Dm`, `K:Am`), **Hijaz** (e.g. `K:D phr ^F`, `K:A phr ^G`, `K:G phr ^F`), **Kurd** (e.g. `K:Gphr`, `K:Dphr`, `K:Aphr`). Do not force Bb Ajam / G Nahawand / D Hijaz / D Kurd.
+- If the user specifies a maqam, use it for the whole score (or as requested), even if the old score was in another maqam. If the old score has a maqam/key and the user says nothing, preserve its opening key as the home colour unless the diagnosis shows it contradicts the poem.
+- Only when the choice is free, use the mood map as a guide: Ajam = pride/clarity/repose, Nahawand = gravity/tenderness/elegy, Hijaz = tension/battle/fire, Kurd = lament; do not use quarter tones unless asked.
 - For a long qasida, use at least two colours and return to the opening colour for the final refrain/outro. Put `[K:...]` at the start of both voices in each section and make every section's two voices agree.
 - Voice ranges: keep the melody in a comfortable middle register; make chorus 2 higher than chorus 1 by a third or fourth and give it a new final phrase.
 
@@ -115,7 +125,7 @@ Do not hand-write hundreds of bars. Write `tools/build_score.py` with:
 python tools/check_score.py score/new.abc \
   --old source/old.abc \
   --lyrics lyrics/tagged.txt \
-  --max-seconds 300
+  --max-seconds <target_seconds>
 abc2midi score/new.abc -o /tmp/new.mid
 python tools/syllables.py lyrics/lyrics.txt
 ```
@@ -145,9 +155,13 @@ Also verify:
 ```markdown
 # Fix Plan — <song>
 
-## Constraints
-- M: <meter>, L: <unit>, Q: <tempo>, max seconds: <N>
-- bars limit = floor(max_seconds * BPM / (beats_per_bar * 60)); target bars = <B> (margin <M> s)
+## Constraints (extracted, never assumed)
+- target duration: <seconds> (source: user / old score / fallback)
+- M: <meter>, L: <unit>, Q: <tempo — beat unit and BPM>
+- beat unit in whole notes: <e.g. 1/4>; M in whole notes: <e.g. 2/4>
+- seconds/bar = (M / Q unit) × 60 / BPM = <s>; target bars = floor(target_seconds / seconds_per_bar) = <B> (margin <M> s)
+- maqam requirement: <user-specified / preserved from old score / free choice>; home key and any modulations: <...>
+- mood/style: <...>
 - Arabic lines in Intro/Outro: <which are sung>
 - bayt syllable totals: <section: counts>; elisions: <where>
 

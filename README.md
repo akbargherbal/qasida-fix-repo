@@ -60,7 +60,8 @@ The English text in square brackets in `lyrics/lyrics.txt` is low-priority Suno 
 ## Reproduce validation
 
 ```bash
-./tools/validate.sh
+./tools/validate.sh                 # default target: 300 s
+MAX_SECONDS=210 ./tools/validate.sh # override per song requirement (seconds)
 ```
 
 Current result: `check_score.py` returns **OK**; 208 bars, 293.6 s, all vocal counts match syllables, both voices have equal bar counts in every section, and `abc2midi` renders without warnings. The only messages are three pronoun-hā lengthening notes in verse 4 (`بَوَّأْتُهُ`, `أَلْبَسْتُهُ`, `أَثْوَابَهُ`), accepted as normal classical singing.
