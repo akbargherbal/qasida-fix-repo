@@ -66,7 +66,7 @@ seconds_per_bar = (M in whole notes / Q beat unit in whole notes) × 60 / BPM
 max_bars = floor(target_seconds / seconds_per_bar)
 ```
 
-With `Q:1/4=BPM` this is simply `beats_per_bar × 60 / BPM`. Examples:
+When `Q:1/4=BPM` in a quarter-note meter (`2/4`, `3/4`, `4/4`), this reduces to `M numerator × 60 / BPM`. Examples:
 - 2/4 at 85 BPM: 1.4118 s/bar; 300 s allows 212 bars (208 bars = 293.6 s); 6 min allows 255.
 - 4/4 at 120 BPM: 2.0 s/bar; 210 s allows 105 bars.
 - 3/4 at 90 BPM: 2.0 s/bar; 360 s allows 180 bars.
@@ -87,12 +87,12 @@ Allocate bars per section before writing a melody. Suggested default:
 - All four maqamat are available on any suitable tonic: **Ajam** (e.g. `K:Bb`, `K:F`, `K:C`), **Nahawand** (e.g. `K:Gm`, `K:Dm`, `K:Am`), **Hijaz** (e.g. `K:D phr ^F`, `K:A phr ^G`, `K:G phr ^F`), **Kurd** (e.g. `K:Gphr`, `K:Dphr`, `K:Aphr`). Do not force Bb Ajam / G Nahawand / D Hijaz / D Kurd.
 - If the user specifies a maqam, use it for the whole score (or as requested), even if the old score was in another maqam. If the old score has a maqam/key and the user says nothing, preserve its opening key as the home colour unless the diagnosis shows it contradicts the poem.
 - Only when the choice is free, use the mood map as a guide: Ajam = pride/clarity/repose, Nahawand = gravity/tenderness/elegy, Hijaz = tension/battle/fire, Kurd = lament; do not use quarter tones unless asked.
-- For a long qasida, use at least two colours and return to the opening colour for the final refrain/outro. Put `[K:...]` at the start of both voices in each section and make every section's two voices agree.
+- Unless the user requires a single maqam for the whole song, for a long qasida use at least two colours and return to the opening colour for the final refrain/outro. Put `[K:...]` at the start of both voices in each section and make every section's two voices agree.
 - Voice ranges: keep the melody in a comfortable middle register; make chorus 2 higher than chorus 1 by a third or fourth and give it a new final phrase.
 
 ## 6. Set the words
 
-- With `L:1/16`: long syllable = `4`, short = `2`; lengthen only the final syllable of a line (or a deliberate cadence note). Avoid odd values (`3`, `5`, ...) as a default.
+- With `L:1/16`: long syllable = `4`, short = `2`; lengthen only the final syllable of a line (or a deliberate cadence note). Avoid odd values (`3`, `5`, ...) as a default. (Scale these values if `L` differs.)
 - Set **one vocal note onset per syllable** unless a melisma is intentional and `--allow-melisma` is used.
 - Make each hemistich a multiple of 8 units when possible (usually 32 units = 4 bars). Put the extra 8-unit bar after a bayt as a full vocal rest for an instrument reply.
 - If a line is too dense for its base units, do not drop syllables: add a bar or adjust the structural split.
@@ -113,7 +113,7 @@ Allocate bars per section before writing a melody. Suggested default:
 Do not hand-write hundreds of bars. Write `tools/build_score.py` with:
 
 1. `auto(pitches, pattern, total)` — derives durations from the pattern, lengthens the final syllable, asserts `len(pitches) == len(pattern)`.
-2. `make_bars(events)` — accumulates 8-unit bars, splits rests/notes at boundaries, ties notes over barlines, asserts no partial final bar.
+2. `make_bars(events)` — accumulates complete bars and splits rests/notes at boundaries, ties notes over barlines, asserts no partial final bar. Compute the bar length from `M` and `L`; it is 8 units here because the song is 2/4 with `L:1/16`.
 3. Section table — label, key, vocal events (or `None` for instrumental sections), explicit instrument bars for instrumental sections.
 4. `FILLS` map — 1-based bar index → instrument bar for vocal sections.
 5. Renderer — asserts vocal and instrument bars have equal length; writes `[K:...]` first in both voices; emits `% label` before each section.

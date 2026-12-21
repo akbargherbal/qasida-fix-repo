@@ -42,7 +42,7 @@ Fix the faulty two-voice ABC score for the qasida while preserving the user's te
 | 11 | `outro` | 13 | 104 | Bb Ajam | last two lines + 4-bar guitar tail on Bb |
 | | **Total** | **208** | **1664** | | **293.6 s** |
 
-The original 2/4 formula is `bars × 2 × 60 / BPM`; the skill's 4/4 formula must not be applied here.
+Duration uses the meter-independent formula `seconds_per_bar = (M in whole notes / Q beat unit in whole notes) × 60 / BPM`; for `M:2/4` with `Q:1/4=85` that is `2 × 60 / 85 = 1.4118 s` per bar.
 
 ### Maqam choices
 
@@ -85,7 +85,7 @@ The original 2/4 formula is `bars × 2 × 60 / BPM`; the skill's 4/4 formula mus
    - `python tools/check_score.py score/new.abc --old source/old.abc --lyrics lyrics/tagged.txt --max-seconds 300`
    - `abc2midi score/new.abc -o /tmp/new.mid`
    - save output to `reports/validation.txt`.
-6. Commit and tag the result; document the listening caveat.
+6. Commit the result; document the listening caveat.
 
 ## 5. Definition of done
 
